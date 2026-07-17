@@ -75,3 +75,16 @@ konfiguruję CI/CD, routing, TLS, sekrety oraz obserwowalność. Moje projekty i
 - Dobieram sposób komunikacji i przechowywania danych do konkretnego przypadku użycia.
 - Traktuję konteneryzację, CI/CD, wdrożenie i monitoring jako część rozwiązania.
 - Wykorzystuję AI do planowania, analizy architektury, code review i diagnozowania problemów — jako dodatkową perspektywę, nie autopilota.
+
+## Obecnie rozwijam
+
+- Kubernetes, Infrastructure as Code, Terraform i Ansible,
+- projektowanie oraz optymalizację baz PostgreSQL,
+- Spring AI, RAG, tool calling i integracje z bazami wektorowymi,
+- Go jako drugi język backendowy.
+
+## Kontakt
+
+- 🌐 [gwawrzen.pl](https://gwawrzen.pl)
+- 💼 [LinkedIn](https://www.linkedin.com/in/grzegorz-wawrzen/)
+- 🧑‍💻 [GitHub](https://github.com/WGrzesiek)
